@@ -1,6 +1,6 @@
 # Python in Google Colab, from scratch
 
-> 🎬 You can find the videos of the course “Python from scratch” at [Skillshore.co](https://skillshore.co/en/courses#python).
+> 🎬 You can find the videos of the course “Python from scratch” at [Skillshore.co](https://skillshore.co/en/courses/python/1).
 
 Twenty lessons as Google Colab notebooks: you install nothing, you just open the link and run the cells. They are the same lessons as the VS Code repository, adapted to Colab.
 

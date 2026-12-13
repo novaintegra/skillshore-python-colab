@@ -1,6 +1,6 @@
 # Python en Google Colab, desde cero
 
-> 🎬 Los videos del curso «Python desde cero» los encuentras en [Skillshore.co](https://skillshore.co/cursos#python).
+> 🎬 Los videos del curso «Python desde cero» los encuentras en [Skillshore.co](https://skillshore.co/cursos/python/1).
 
 Veinte lecciones como cuadernos de Google Colab: no instalas nada, solo abres el enlace y ejecutas las celdas. Son las mismas lecciones del repositorio de VS Code, adaptadas a Colab.
 

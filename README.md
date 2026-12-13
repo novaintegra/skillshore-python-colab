@@ -2,7 +2,7 @@
 
 **Español** · [English](#english)
 
-> 🎬 Los videos del curso «Python desde cero» los encuentras en [Skillshore.co](https://skillshore.co/cursos#python).
+> 🎬 Los videos del curso «Python desde cero» los encuentras en [Skillshore.co](https://skillshore.co/cursos/python/1).
 
 Veinte lecciones de Python como cuadernos de Google Colab: no instalas nada, solo abres el enlace y ejecutas las celdas.
 
@@ -13,7 +13,7 @@ Veinte lecciones de Python como cuadernos de Google Colab: no instalas nada, sol
 
 ## English
 
-> 🎬 You can find the videos of the course “Python from scratch” at [Skillshore.co](https://skillshore.co/en/courses#python).
+> 🎬 You can find the videos of the course “Python from scratch” at [Skillshore.co](https://skillshore.co/en/courses/python/1).
 
 Twenty Python lessons as Google Colab notebooks: you install nothing, you just open the link and run the cells.
 
